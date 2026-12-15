@@ -1,0 +1,11 @@
+{
+  "repository": "ucas-vg/PointTinyBenchmark",
+  "commit": "bf6b83aa9a149ae15087eed4e9a7283f5cc67603",
+  "source_path": "tiny_benchmark/maskrcnn_benchmark/data/datasets/evaluation/coco/cocoeval.py",
+  "source_sha256": "222b3173510e7a89bd03d077dce5d4a11e23ea6a7cd22afbbe930817b0886557",
+  "local_sha256": "219526ccbd6fe9c90e8db83b7f773e8b703bbee75897e553141723b4f8c9d7ff",
+  "compatibility_changes": [
+    "np.float alias replaced by builtin float",
+    "np.linspace sample count cast to int; no metric logic changes"
+  ]
+}

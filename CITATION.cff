@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and acknowledge the upstream DEIM project when using this implementation."
+type: software
+title: "High-resolution features and detail-guided cross-scale fusion for small object detection in UAV imagery"
+authors:
+  - family-names: Luo
+    given-names: Yiming
+  - family-names: Li
+    given-names: Lihong
+keywords:
+  - object detection
+  - unmanned aerial vehicles
+  - feature alignment
+  - small objects
