@@ -1,0 +1,24 @@
+UAV-DEIM research implementation
+
+This repository adapts DEIM, Copyright (C) INTELLINDUST INFORMATION
+TECHNOLOGY (SHENZHEN) CO., LTD. and all its affiliates.
+https://github.com/Intellindust-AI-Lab/DEIM
+
+The upstream Apache License 2.0 and original attribution headers are retained.
+DEIM builds on D-FINE (https://github.com/Peterande/D-FINE), RT-DETR
+(https://github.com/lyuwenyu/RT-DETR), DETR and torchvision. Other copyright
+notices in individual files remain in effect.
+
+Local changes include the HR-P3 configuration, query ranking, DGAF integration,
+optional experimental components, data adapters, validation, training control,
+portable configuration paths, YAML parsing, profiling and visualization code.
+The original detection architecture and the project-specific changes are
+identified in README.md and docs/reproduction.md.
+
+The TinyPerson evaluator in third_party/tinyperson comes from
+https://github.com/ucas-vg/PointTinyBenchmark at commit
+bf6b83aa9a149ae15087eed4e9a7283f5cc67603. Its MIT license, attribution
+and compatibility changes are recorded in that directory.
+
+Data, third-party checkpoint files and trained model parameters are not
+redistributed. Consult the respective projects for terms of use.

@@ -1,0 +1,4 @@
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+extend-exclude = '/(third_party|engine|dataset|weights|runs|paper_figures)/'

@@ -1,0 +1,16 @@
+# Python 3.11. Select the matching CPU or CUDA wheel index first.
+torch==2.4.1
+torchvision==0.19.1
+faster-coco-eval==1.7.2
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10
+PyYAML>=6.0
+tensorboard>=2.14
+filelock>=3.12
+calflops==0.3.2
+accelerate>=0.30
+transformers>=4.46,<5
+defusedxml>=0.7
+packaging>=23
+rich>=13

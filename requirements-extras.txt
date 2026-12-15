@@ -1,0 +1,3 @@
+# Parquet import and figure rendering
+pyarrow>=16.1
+matplotlib>=3.9
